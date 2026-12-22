@@ -73,7 +73,7 @@ Test 20 of your real URLs, including your hardest JavaScript pages, before you s
 - [SerpApi alternatives](https://github.com/KeithZhai/serpapi-alternatives)
 - [Tavily alternatives](https://github.com/KeithZhai/tavily-alternatives)
 - [Web search APIs for agents: feature matrix](https://github.com/KeithZhai/web-search-apis-for-agents)
-- Browser side: [Browserbase alternatives](https://github.com/KeithZhai/browserbase-alternatives), [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login)
+- Browser side: [Browserbase alternatives](https://github.com/KeithZhai/browserbase-alternatives), [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login), [Extracting data from JavaScript-heavy sites](https://github.com/KeithZhai/javascript-heavy-website-data-extraction)
 - Data: [search freshness spot check, 8 developer questions, Dec 16, 2026](https://huggingface.co/datasets/keithzhai/search-freshness-check) (Hugging Face dataset; method and raw results)
 
 License: CC BY 4.0. Corrections welcome as issues or pull requests.
