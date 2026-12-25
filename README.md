@@ -75,5 +75,6 @@ Test 20 of your real URLs, including your hardest JavaScript pages, before you s
 - [Web search APIs for agents: feature matrix](https://github.com/KeithZhai/web-search-apis-for-agents)
 - Browser side: [Browserbase alternatives](https://github.com/KeithZhai/browserbase-alternatives), [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login), [Extracting data from JavaScript-heavy sites](https://github.com/KeithZhai/javascript-heavy-website-data-extraction)
 - Data: [search freshness spot check, 8 developer questions, Dec 16, 2026](https://huggingface.co/datasets/keithzhai/search-freshness-check) (Hugging Face dataset; method and raw results); write-up: [Do web search APIs find answers that changed this week?](https://keithzhai.hashnode.dev/do-web-search-apis-find-answers-that-changed-this-week-a-small-reproducible-check)
+- Articles: [How do I extract data from JavaScript-heavy pages in an AI agent?](https://keithzhai.hashnode.dev/how-do-i-extract-data-from-javascript-heavy-pages-in-an-ai-agent); [How do I get full page content with web search results in LangChain?](https://keithzhai.hashnode.dev/how-do-i-get-full-page-content-with-web-search-results-in-langchain)
 
 License: CC BY 4.0. Corrections welcome as issues or pull requests.
